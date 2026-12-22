@@ -1,0 +1,68 @@
+{
+  "input": {
+    "file_name": "DepthMap_4.dat"
+  },
+  "output": {
+    "file_name": "output/model_v4.obj",
+    "format": "obj"
+  },
+  "reflection_model": {
+    "name": "lambert",
+    "shininess": 24.0,
+    "roughness": 0.75,
+    "fresnel": 1.3,
+    "diffuse_color": [
+      0.72,
+      0.78,
+      0.88
+    ],
+    "specular_color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "light": {
+    "direction": [
+      0.35,
+      0.55,
+      1.0
+    ],
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "intensity": 1.15,
+    "ambient": [
+      0.18,
+      0.18,
+      0.22
+    ]
+  },
+  "camera": {
+    "position": [
+      0.0,
+      0.0,
+      -800.0
+    ],
+    "target": [
+      0.0,
+      0.0,
+      400.0
+    ],
+    "up": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "fov": 45.0,
+    "projection": "perspective",
+    "ortho_scale": 2.0
+  },
+  "render": {
+    "file_name": "output/render_lambert.bmp",
+    "width": 1200,
+    "height": 900
+  }
+}
